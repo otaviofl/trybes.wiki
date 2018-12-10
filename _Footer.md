@@ -111,14 +111,29 @@ ______________________________________________
 
 Mergulho
 
-Nome: XDivers Scuba School
+## Profile
+Image-avatar:
+Nome - H1: XDivers Scuba School
+Atividade - H2: (sub title): Scuba Diving Center in Rio de Janeiro
 Endereço: Rua Visconde de Pirajá 550 Sala 1113 (7,69 km)
+Short_description - p: "Courses, trips and equipment sales. Everything for those who are passionate about the sea!"
 22460-190 Rio de Janeiro
 Telefone: (21) 3902-6002
 e-mail:
 facebook: https://www.facebook.com/xdivers/
 website: www.xdivers.com.br
-review: 5,0
+rating: 5,0
+
+### Card
+Image-banner:
+Title - H1: Four dives in Angra dos Reis!
+Short-description - p: "December has arrived! Come and dive with us. Let's get the chat and skills up to date. We will be staying at Recanto do Bem-te-vi, and going out with the best scuba operator of Costa Verde, Sotto Mare - Diving Center. We still have some vacancies, who is in"
+Heads-Up - h2: Limited vacancies. Cost for two dives per day. Experience for all levels of certification
+Value: R$350,00
+Vacancy: (como mostrar total e vagas ocupadas) 33
+Data Inicio: 15Dez
+Data termino:16Dez
+
 
 Nome: Coral de Fogo Diving Experience SSI
 Endereço: Avenida Repórter Nestor Moreira, 1, Botafogo
