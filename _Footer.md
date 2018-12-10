@@ -111,7 +111,7 @@ ______________________________________________
 
 Mergulho
 
-## Profile
+## Profile: XDivers
 Image-avatar:
 Nome - H1: XDivers Scuba School
 Atividade - H2: (sub title): Scuba Diving Center in Rio de Janeiro
@@ -124,7 +124,7 @@ facebook: https://www.facebook.com/xdivers/
 website: www.xdivers.com.br
 rating: 5,0
 
-### Card
+### Card: XDivers
 Image-banner:
 Title - H1: Four dives in Angra dos Reis!
 Short-description - p: "December has arrived! Come and dive with us. Let's get the chat and skills up to date. We will be staying at Recanto do Bem-te-vi, and going out with the best scuba operator of Costa Verde, Sotto Mare - Diving Center. We still have some vacancies, who is in"
